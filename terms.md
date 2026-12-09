@@ -16,7 +16,12 @@ permalink: /terms
 - 고객지원: [지원 페이지](/support)
 - 개인정보: [개인정보 처리방침](/privacy)
 
-<!-- TODO: 사업자 정보(상호, 대표자, 사업자등록번호, 통신판매업 신고번호, 주소)는 운영자가 결정한 뒤 여기에 추가한다. -->
+사업자 정보
+
+- 상호: 고요웍스(GOYO WORKS) · 대표자: 문익재
+- 사업자등록번호: 821-04-03950 · 통신판매업 신고번호: 제2026-성남분당A-1107호
+- 주소: 경기도 성남시 분당구 판교원로 237, 708동 1202호 (판교동, 판교원마을7단지아파트)
+- 전화: 010-3137-4147 · 이메일: [contact@goyo.works](mailto:contact@goyo.works)
 
 이 약관은 법령에 따라 설명·동의가 필요한 사항의 개별 안내나 동의 절차를 대신하지 않습니다. 미성년자는 거주지 법령에 따라 필요한 경우 보호자의 동의를 받아 이용해야 합니다.
 
@@ -114,6 +119,8 @@ permalink: /terms
 These terms apply to **Yesterday & Today Weather** (어제오늘날씨, the “App”), operated by **GOYO WORKS**, and its weather information, illustration packs, subscription and related features on iPhone and Android.
 
 Contact: [pledge-equal-path@duck.com](mailto:pledge-equal-path@duck.com). See our [support page](/support) and [Privacy Policy](/privacy).
+
+Business information: GOYO WORKS (고요웍스), representative Ikjae Moon (문익재). Business registration no. 821-04-03950. Mail-order business registration no. 2026-Seongnam Bundang-A-1107. Address: 1202-ho, 708-dong, 237 Pangyowon-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Republic of Korea. Phone: +82-10-3137-4147. Email: [contact@goyo.works](mailto:contact@goyo.works).
 
 These terms do not replace any separate notice or consent required by law. Minors must obtain a parent’s or guardian’s consent where the law of their place of residence requires it.
 
