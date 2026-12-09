@@ -1,6 +1,6 @@
 ---
 title: 어제오늘날씨 이용약관 · GOYO WORKS
-description: 어제오늘날씨의 무료 날씨 기능, 광고 없이 보기 월 구독, 광고, 그림 팩 및 이용자의 권리에 관한 약관입니다.
+description: 어제오늘날씨의 무료 날씨 기능, ‘광고 없이 보기’ 월 구독, 그림 팩, 광고와 이용자의 권리에 관한 약관입니다.
 slug: terms
 permalink: /terms
 ---
@@ -16,11 +16,13 @@ permalink: /terms
 - 고객지원: [지원 페이지](/support)
 - 개인정보: [개인정보 처리방침](/privacy)
 
+<!-- TODO: 사업자 정보(상호, 대표자, 사업자등록번호, 통신판매업 신고번호, 주소)는 운영자가 결정한 뒤 여기에 추가한다. -->
+
 이 약관은 법령에 따라 설명·동의가 필요한 사항의 개별 안내나 동의 절차를 대신하지 않습니다. 미성년자는 거주지 법령에 따라 필요한 경우 보호자의 동의를 받아 이용해야 합니다.
 
 ## 2. 서비스와 이용 요금
 
-앱은 어제·지금·내일의 날씨 비교, 시간별 예보, 도시 검색, 위치 저장, 홈 화면 위젯, 아침 날씨 알림, 날씨 카드와 약속 날짜 링크 공유, 화면 설정 기능을 제공합니다. **날씨 기능은 모두 무료이며, 회원 가입이 필요 없습니다.** 광고를 없애고 구독 전용 그림 팩을 쓰고 싶다면 선택 사항인 월 구독 “광고 없이 보기”를 이용할 수 있습니다(3조). 인터넷 연결에 따른 통신 요금은 이용자의 통신 요금제에 따라 발생할 수 있습니다.
+앱은 어제·지금·내일의 날씨 비교, 시간별 예보, 도시 검색, 위치 저장, 홈 화면 위젯, 아침 날씨 알림, 날씨 카드와 약속 날짜 링크 공유, 화면 설정 기능을 제공합니다. **날씨 기능은 모두 무료이며, 회원 가입이 필요 없습니다.** 광고를 없애고 구독 전용 그림 팩을 쓰고 싶다면 선택 사항인 월 구독 “광고 없이 보기”를 이용할 수 있습니다(제3조). 인터넷 연결에 따른 통신 요금은 이용자의 통신 요금제에 따라 발생할 수 있습니다.
 
 일부 기능에는 인터넷 연결과 지원되는 운영체제가 필요합니다. 위치 권한과 알림 권한은 선택 사항이며, 위치 권한을 거부해도 기본 위치 또는 직접 검색한 도시의 날씨를 볼 수 있습니다. 저장된 날씨와 내려받은 그림은 기기에서 다시 사용할 수 있으나, 최신 자료를 받으려면 인터넷 연결이 필요합니다.
 
@@ -30,14 +32,21 @@ permalink: /terms
 
 “광고 없이 보기”는 선택 사항인 자동 갱신 월 구독입니다. 구독하지 않아도 날씨 기능은 그대로 쓸 수 있습니다.
 
-- **혜택**: 구독 중에는 앱의 배너 광고가 모두 사라집니다. 구독 전용 그림 팩(예: 작은 산골역 밤이, 구름 우체국 모래)도 쓸 수 있습니다. 구독 전용 팩의 목록은 바뀔 수 있습니다.
-- **가격과 기간**: 1개월 단위로 결제합니다. 가격은 App Store 또는 Google Play가 이용자의 나라 통화로 보여 주며, 한국에서는 월 700원입니다. 결제 전에 스토어 화면의 최종 가격을 확인해 주세요.
-- **결제와 자동 갱신**: 결제는 이용자의 Apple 또는 Google 계정으로 이루어집니다. 해지하지 않으면 매달 같은 가격으로 자동 갱신되어 같은 계정으로 결제됩니다.
-- **해지**: iPhone은 App Store의 구독 설정에서, Android는 Google Play의 구독 메뉴에서 해지합니다. 앱 설정에서도 해당 화면을 열 수 있습니다. iPhone은 현재 기간이 끝나기 최소 24시간 전에 해지해야 다음 결제가 되지 않습니다. 앱을 지워도 구독은 해지되지 않습니다. 해지해도 이미 결제한 기간이 끝날 때까지 혜택이 유지됩니다.
-- **환불**: 환불은 Apple 또는 Google의 환불 정책과 절차를 따릅니다. iPhone은 Apple에, Android는 Google Play에 요청할 수 있습니다. 도움이 필요하면 운영자에게 메일을 보내 주세요. 법령이 보장하는 청약철회와 환불 권리는 그대로 유지됩니다.
-- **구독이 끝나면**: 광고가 다시 표시되고 무료 그림 팩으로 돌아갑니다. 구독 전용 팩은 다시 구독할 때까지 선택할 수 없습니다.
+- **혜택**: 구독 중에는 앱의 배너 광고가 모두 사라집니다. 구독 전용 그림 팩(예: ‘작은 산골역’의 밤이, ‘구름 우체국’의 모래)도 쓸 수 있습니다. 구독 전용 그림 팩은 늘어날 수 있습니다. 그림 팩을 빼야 하는 경우에는 미리 알리고, 적어도 같은 수준의 혜택을 유지합니다.
+- **가격과 기간**: 1개월 단위로 결제합니다. 가격은 App Store 또는 Google Play가 이용자의 나라 통화로 보여 주며, 한국에서는 월 700원(부가가치세 포함)입니다. 결제 전에 스토어 화면의 최종 가격을 확인해 주세요.
+- **결제와 자동 갱신**: 결제는 이용자의 Apple 또는 Google 계정으로 이루어집니다. 해지하지 않으면 매달 그때의 가격으로 자동 갱신되어 같은 계정으로 결제됩니다. 가격이 바뀌는 경우는 아래 “가격과 혜택의 변경”을 따릅니다.
+- **해지**:
+  - iPhone: 설정 → [사용자 이름] → 구독 → 어제오늘날씨 → 구독 취소. 현재 기간이 끝나기 최소 24시간 전에 해지해야 다음 결제가 되지 않습니다.
+  - Android: Google Play 앱 → 프로필 아이콘 → 결제 및 정기 결제 → 정기 결제 → 어제오늘날씨 → 정기 결제 취소. 또는 [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions)에서 취소합니다. 다음 결제일 전에 취소해야 다음 결제가 되지 않습니다.
+  - 구독 중에는 앱 설정의 ‘광고 없이 보기’ 화면에서도 스토어 구독 화면을 열 수 있습니다. 앱을 지워도 구독은 해지되지 않습니다. 해지해도 이미 결제한 기간이 끝날 때까지 혜택이 유지됩니다.
+- **청약철회와 환불**:
+  - 한국 이용자는 결제한 날부터 7일 안에, 혜택을 쓰지 않았다면 청약철회를 할 수 있습니다. iPhone은 Apple([reportaproblem.apple.com](https://reportaproblem.apple.com))에, Android는 Google Play([환불 안내](https://support.google.com/googleplay/answer/2479637))에 요청합니다. 혜택을 이미 쓴 경우에는 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조에 따라 청약철회가 제한될 수 있습니다.
+  - 그 밖의 환불은 Apple 또는 Google의 환불 정책과 절차를 따릅니다. Android 결제는 운영자도 Google Play를 통해 환불할 수 있습니다.
+  - 스토어에서 환불이 어려우면 운영자에게 메일을 보내 주세요. 안내해 드리겠습니다. 법령이 보장하는 청약철회와 환불 권리는 그대로 유지됩니다.
+- **미성년자의 구독**: 미성년자가 보호자의 동의 없이 구독했다면, 법령이 허용하는 범위에서 미성년자 본인 또는 보호자가 취소할 수 있습니다. 스토어나 운영자 메일로 문의해 주세요.
+- **구독이 끝나면**: 광고가 다시 표시되고 무료 그림 팩으로 돌아갑니다. 구독 전용 그림 팩은 다시 구독할 때까지 선택할 수 없습니다.
 - **구매 복원**: 기기를 바꾸거나 앱을 다시 설치했다면, 같은 Apple 또는 Google 계정으로 로그인한 뒤 앱의 “구매 복원”을 눌러 주세요.
-- **가격과 혜택의 변경**: 가격이나 혜택이 바뀌면 App Store·Google Play 규칙과 법령에 따라 미리 알립니다. 가격이 오를 때 스토어가 동의를 요구하는 경우, 동의하지 않으면 구독이 갱신되지 않을 수 있습니다.
+- **가격과 혜택의 변경**: 가격이나 혜택이 바뀌면 다음 결제 전에 앱과 스토어에서 알립니다. 한국 이용자에게는 법령에 따라 적어도 30일 전에 알리고 동의를 받습니다. 동의하지 않으면 구독은 갱신되지 않으며, 이미 결제한 기간이 끝날 때까지 혜택이 유지됩니다.
 - **결제 정보**: 결제는 Apple과 Google이 처리합니다. 운영자는 카드 번호 같은 결제 정보를 받지 않습니다.
 - **iPhone 이용자**: 이 약관과 함께 Apple의 [표준 사용권 계약(EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)이 적용됩니다.
 
@@ -110,7 +119,7 @@ These terms do not replace any separate notice or consent required by law. Minor
 
 ## 2. Service and charges
 
-The App compares yesterday’s, current and tomorrow’s weather, and offers hourly forecasts, city search, saved locations, home-screen widgets, a morning weather alarm, shareable weather cards and plan-date links, and display settings. **All weather features are free. No account is needed.** If you want to remove ads and use subscriber-only illustration packs, you can choose the optional monthly “Remove ads” subscription (section 3). Your network provider may charge for data use.
+The App compares yesterday’s, current and tomorrow’s weather, and offers hourly forecasts, city search, saved locations, home-screen widgets, a morning weather reminder, shareable weather cards and plan-date links, and display settings. **All weather features are free. No account is needed.** If you want to remove ads and use subscriber-only illustration packs, you can choose the optional monthly “Remove ads” subscription (section 3). Your network provider may charge for data use.
 
 Some features need an internet connection and a supported operating system. Location and notification permissions are optional. Without location permission, you can use the default location or search for a city. Saved weather and downloaded illustrations may be used offline; an internet connection is needed to obtain updates.
 
@@ -120,20 +129,27 @@ Anyone who receives a weather card or plan-date link you share can open it. The 
 
 “Remove ads” is an optional, auto-renewing monthly subscription. You can use all weather features without it.
 
-- **What you get**: While subscribed, all banner ads in the App are removed and you can use subscriber-only illustration packs (for example, Little Mountain Station, Bami and Cloud Post Office, Morae). The list of subscriber-only packs may change.
-- **Price and period**: You pay for one month at a time. The App Store or Google Play shows the price in your local currency. In Korea it is ₩700 per month. Check the final price on the store screen before you pay.
-- **Payment and renewal**: Payment is charged to your Apple or Google account. Unless you cancel, the subscription renews automatically each month at the same price and is charged to the same account.
-- **Cancel**: On iPhone, cancel in your App Store subscription settings. On Android, cancel in the Google Play subscriptions menu. The App’s settings can also open these screens. On iPhone, cancel at least 24 hours before the current period ends to avoid the next charge. Deleting the App does not cancel the subscription. After you cancel, you keep the benefits until the end of the period you already paid for.
-- **Refunds**: Refunds follow Apple’s or Google’s refund policies and procedures. Ask Apple on iPhone or Google Play on Android. If you need help, email us. Statutory withdrawal and refund rights are not affected.
-- **When it ends**: Ads return and the App goes back to the free illustration packs. Subscriber-only packs cannot be selected until you subscribe again.
+- **What you get**: While subscribed, all banner ads in the App are removed and you can use subscriber-only illustration packs (for example, the Little Mountain Station pack with Bami, and the Cloud Post Office pack with Morae). Subscriber-only illustration packs may be added. If a pack must be removed, we tell you in advance and keep benefits of at least the same level.
+- **Price and period**: You pay for one month at a time. The App Store or Google Play shows the price in your local currency. In Korea it is ₩700 per month (VAT included). Check the final price on the store screen before you pay.
+- **Payment and renewal**: Payment is charged to your Apple or Google account. Unless you cancel, the subscription renews automatically each month at the then-current price and is charged to the same account. Price changes follow “Changes to price or benefits” below.
+- **Cancel**:
+  - iPhone: Settings → [your name] → Subscriptions → Yesterday & Today Weather → Cancel Subscription. Cancel at least 24 hours before the current period ends to avoid the next charge.
+  - Android: Google Play app → profile icon → Payments & subscriptions → Subscriptions → Yesterday & Today Weather → Cancel subscription, or cancel at [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions). Cancel before the next billing date to avoid the next charge.
+  - While you are subscribed, the App’s “Remove ads” screen also links to that store page. Deleting the App does not cancel the subscription. After you cancel, you keep the benefits until the end of the period you already paid for.
+- **Withdrawal and refunds**:
+  - Users in Korea may withdraw within 7 days of payment if they have not used the benefits. On iPhone, ask Apple ([reportaproblem.apple.com](https://reportaproblem.apple.com)); on Android, ask Google Play ([refund help](https://support.google.com/googleplay/answer/2479637)). Once the benefits have been used, withdrawal may be limited under Article 17 of Korea’s Act on the Consumer Protection in Electronic Commerce.
+  - Other refunds follow Apple’s or Google’s refund policies and procedures. For Android payments, we can also refund through Google Play.
+  - If a store refund is difficult, email us and we will help. Statutory withdrawal and refund rights are not affected.
+- **Subscriptions by minors**: If a minor subscribed without a guardian’s consent, the minor or the guardian may cancel where the law allows. Contact the store or email us.
+- **When it ends**: Ads return and the App goes back to the free illustration packs. Subscriber-only illustration packs cannot be selected until you subscribe again.
 - **Restore purchases**: After you change devices or reinstall the App, sign in with the same Apple or Google account and tap “Restore purchases” in the App.
-- **Changes to price or benefits**: We give advance notice of changes as required by App Store and Google Play rules and by law. If a store asks you to accept a price increase and you do not, the subscription may not renew.
+- **Changes to price or benefits**: If the price or benefits change, we tell you in the App and the store before the next charge. For users in Korea, we give notice at least 30 days in advance and ask for consent as required by law. If you do not consent, the subscription does not renew, and you keep the benefits until the end of the period you already paid for.
 - **Payment data**: Apple and Google process payments. We do not receive your card number or other payment details.
 - **iPhone users**: Apple’s [Standard End User License Agreement (EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies together with these terms.
 
 ## 4. Weather information
 
-Weather, precipitation probabilities and air quality rely on observations and forecasts from external providers. They may differ from actual conditions or be delayed. Offline views may show recently saved data. Widgets and the morning alarm show the last forecast the App received, so they may differ from the latest forecast. Illustrations and animation explain the weather; they are not measurements or images of the actual location.
+Weather, precipitation probabilities and air quality rely on observations and forecasts from external providers. They may differ from actual conditions or be delayed. Offline views may show recently saved data. Widgets and the morning weather reminder show the last forecast the App received, so they may differ from the latest forecast. Illustrations and animation explain the weather; they are not measurements or images of the actual location.
 
 **The App is for everyday reference.** For safety-critical decisions, including emergency response, aviation and navigation, also consult official local warnings and professional information. We make reasonable efforts to improve data quality and service reliability.
 
@@ -153,7 +169,7 @@ External websites opened from the App (such as app stores and Apple or Google he
 
 ## 7. Privacy and settings
 
-Our [Privacy Policy](/privacy) explains data processing, external services, retention and your choices. Location, notification and tracking permissions and advertising consents are handled separately where required. The App has no user account; locations, language and display preferences, widget content, alarm settings and subscription status are stored on your device.
+Our [Privacy Policy](/privacy) explains data processing, external services, retention and your choices. Location, notification and tracking permissions and advertising consents are handled separately where required. The App has no user account; locations, language and display preferences, widget content, reminder settings and subscription status are stored on your device.
 
 ## 8. Acceptable use
 
