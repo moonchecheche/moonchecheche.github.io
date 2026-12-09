@@ -120,7 +120,7 @@ These terms apply to **Yesterday & Today Weather** (어제오늘날씨, the “A
 
 Contact: [pledge-equal-path@duck.com](mailto:pledge-equal-path@duck.com). See our [support page](/support) and [Privacy Policy](/privacy).
 
-Business information: GOYO WORKS (고요웍스), representative Ikjae Moon (문익재). Business registration no. 821-04-03950. Mail-order business registration no. 2026-Seongnam Bundang-A-1107. Address: 1202-ho, 708-dong, 237 Pangyowon-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Republic of Korea. Phone: +82-10-3137-4147. Email: [contact@goyo.works](mailto:contact@goyo.works).
+Business information: GOYO WORKS (고요웍스), representative 문익재. Business registration no. 821-04-03950. Mail-order business registration no. 2026-Seongnam Bundang-A-1107. Address: 1202-ho, 708-dong, 237 Pangyowon-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Republic of Korea. Phone: +82-10-3137-4147. Email: [contact@goyo.works](mailto:contact@goyo.works).
 
 These terms do not replace any separate notice or consent required by law. Minors must obtain a parent’s or guardian’s consent where the law of their place of residence requires it.
 
